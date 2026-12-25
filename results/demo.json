@@ -1,0 +1,32 @@
+{
+  "readings": 422,
+  "per_kind": {
+    "co2": {
+      "n": 98,
+      "mean": 660.04
+    },
+    "humidity": {
+      "n": 98,
+      "mean": 47.7
+    },
+    "temperature": {
+      "n": 226,
+      "mean": 22.81
+    }
+  },
+  "alerts": 7,
+  "rejected": 1,
+  "devices": {
+    "node-0": "stopped",
+    "node-1": "stopped",
+    "node-2": "stopped",
+    "node-3": "stopped",
+    "node-4": "offline"
+  },
+  "published": 423,
+  "broker": {
+    "connections": 7,
+    "messages_in": 440,
+    "messages_out": 433
+  }
+}

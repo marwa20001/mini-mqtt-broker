@@ -1,0 +1,30 @@
+[
+  {
+    "publishers": 1,
+    "qos": 0,
+    "messages": 10000,
+    "seconds": 0.24,
+    "msgs_per_sec": 41947
+  },
+  {
+    "publishers": 4,
+    "qos": 0,
+    "messages": 10000,
+    "seconds": 0.26,
+    "msgs_per_sec": 39170
+  },
+  {
+    "publishers": 1,
+    "qos": 1,
+    "messages": 10000,
+    "seconds": 1.16,
+    "msgs_per_sec": 8632
+  },
+  {
+    "publishers": 4,
+    "qos": 1,
+    "messages": 10000,
+    "seconds": 0.84,
+    "msgs_per_sec": 11967
+  }
+]
